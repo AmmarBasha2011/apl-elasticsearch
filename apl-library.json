@@ -1,0 +1,20 @@
+{
+  "name": "elasticsearch",
+  "package": "elasticsearch",
+  "version": "1.0.0",
+  "title": "مكتبة elasticsearch — محرك البحث للغة APL",
+  "description": "محرك البحث. كلمات عربية للغة APL تلف حزمة elasticsearch.",
+  "entry": "elasticsearch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "elasticsearch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "elasticsearch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-elasticsearch"
+}
