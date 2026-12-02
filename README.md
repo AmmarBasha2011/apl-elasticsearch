@@ -24,7 +24,7 @@ pip install elasticsearch
 
 ## الكلمات اللي بتضيفها
 
-**1691 عنصراً عربياً** (الدوال: 1677، الثوابت: 14).
+**1690 عنصراً عربياً** (الدوال: 1676، الثوابت: 14).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -1343,7 +1343,6 @@ pip install elasticsearch
 | `الاستيك_هيلبيرس_سكان_خطأ` | `elasticsearch.helpers.ScanError` | دالة |
 | `الاستيك_هيلبيرس_يكسباند_اكتيون` | `elasticsearch.helpers.expand_action` | دالة |
 | `الاستيك_ورجسون_سيرياليزير` | `elasticsearch.OrjsonSerializer` | دالة |
-| `الاستيك_ورجسون_سيرياليزير_افتراضي` | `elasticsearch.OrjsonSerializer.default` | دالة |
 | `الاستيك_ونسوبورتيد_ضرب_خطأ` | `elasticsearch.UnsupportedProductError` | دالة |
 | `الاستيك_يسقل_فونكتيونس_آخر` | `elasticsearch.esql.functions.last` | دالة |
 | `الاستيك_يسقل_فونكتيونس_آخر_وفير_وقت` | `elasticsearch.esql.functions.last_over_time` | دالة |

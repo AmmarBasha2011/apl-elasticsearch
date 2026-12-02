@@ -1324,7 +1324,6 @@ ELASTICSEARCH_FUNCS = {
     "الاستيك_هيلبيرس_سكان_خطأ": "elasticsearch.helpers.ScanError",
     "الاستيك_هيلبيرس_يكسباند_اكتيون": "elasticsearch.helpers.expand_action",
     "الاستيك_ورجسون_سيرياليزير": "elasticsearch.OrjsonSerializer",
-    "الاستيك_ورجسون_سيرياليزير_افتراضي": "elasticsearch.OrjsonSerializer.default",
     "الاستيك_ونسوبورتيد_ضرب_خطأ": "elasticsearch.UnsupportedProductError",
     "الاستيك_يسقل_فونكتيونس_آخر": "elasticsearch.esql.functions.last",
     "الاستيك_يسقل_فونكتيونس_آخر_وفير_وقت": "elasticsearch.esql.functions.last_over_time",
