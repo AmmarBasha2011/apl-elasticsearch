@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة elasticsearch للغة APL
 
 محرك البحث. كلمات عربية للغة APL تلف حزمة Python الحقيقية `elasticsearch`.
